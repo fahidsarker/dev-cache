@@ -1,0 +1,16 @@
+# Binary
+/dev-cache
+*.exe
+
+# Go
+*.test
+coverage.*
+dist/
+
+# Environment
+.env
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/

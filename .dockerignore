@@ -1,0 +1,10 @@
+.git
+.cursor
+dist
+dev-cache
+*.md
+LICENSE
+.env
+.DS_Store
+.idea
+.vscode
